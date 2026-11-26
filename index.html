@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pebble — habits that stick</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="hero">
+        <p class="eyebrow">Pebble</p>
+        <h1>Small habits.<br />Big streaks.</h1>
+        <p class="lede">
+          Track one habit a day, see your streak grow, and get a gentle nudge
+          when you're about to break it.
+        </p>
+        <ul class="perks">
+          <li>Free forever for 3 habits</li>
+          <li>Works offline</li>
+          <li>No ads, no tracking pixels</li>
+        </ul>
+      </section>
+
+      <section class="card" aria-live="polite">
+        <div id="loading" class="loading">Loading…</div>
+
+        <form id="signup" class="form" hidden novalidate>
+          <h2>Create your free account</h2>
+          <div id="fields"></div>
+          <button type="submit" class="cta">Start my streak</button>
+          <p class="fine">Takes less than a minute.</p>
+        </form>
+
+        <div id="done" class="done" hidden>
+          <h2>You're in! 🎉</h2>
+          <p>Check your inbox to confirm your email.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="debug">
+      <span id="debug-info"></span>
+      <button id="reset" type="button">New visitor</button>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
